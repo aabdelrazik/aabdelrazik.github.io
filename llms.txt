@@ -1,0 +1,24 @@
+# Ahmed H. Abdelrazik
+
+> Ahmed H. Abdelrazik (also written Ahmed Abdelrazik or A. H. Abdelrazik; full name Ahmed Hamdy Abdelrazik) is a PhD researcher in computational neuroscience at the University of Tübingen and the Max Planck Institute for Biological Cybernetics, supervised by Prof. Peter Dayan, with a background in aerospace engineering and control theory.
+
+The research studies how brains gather evidence, accumulate it over time, and decide when to stop: sequential decision-making in obsessive-compulsive disorder (modelled as a Partially Observable Markov Decision Process), hierarchical decision-making and meta-control, and the dynamics of large-scale neural activity.
+
+## Profiles
+
+- [Website](https://aabdelrazik.github.io/)
+- [Max Planck Institute for Biological Cybernetics profile](https://www.kyb.tuebingen.mpg.de/person/138654/2549)
+- [ORCID 0009-0006-6597-8378](https://orcid.org/0009-0006-6597-8378)
+- [Google Scholar](https://scholar.google.com/citations?user=WcWaqGMAAAAJ)
+- [GitHub](https://github.com/aabdelrazik)
+- [LinkedIn](https://www.linkedin.com/in/aabdelrazik/)
+- [Bluesky @aabdelrazik.github.io](https://bsky.app/profile/aabdelrazik.github.io)
+
+## Publications
+
+- [Deciding when to decide: how recency, urgency, risk, and bias shape human sequential decision-making - a case study across the obsessive–compulsive spectrum](https://doi.org/10.64898/2026.08.21.746184): A. H. Abdelrazik, P. Dayan. bioRxiv preprint, 2026.
+- [Beyond global synchrony: equivalence between Kuramoto oscillators and the Wilson-Cowan model for large-scale brain networks](https://doi.org/10.1117/12.2670120): with F. A. Torres, M. Otero, C. A. Lea-Carnall, W. El-Deredy. Proc. SPIE 12567 (SIPAIM), 2023.
+
+## Optional
+
+- [CV (PDF)](https://aabdelrazik.github.io/cv.pdf)
